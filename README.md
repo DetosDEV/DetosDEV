@@ -33,7 +33,7 @@ I also share my dev process on [TikTok](https://www.tiktok.com/@prorsole.dev).
 
 `Luau` &nbsp; `OOP Architectures` &nbsp; `Rojo` &nbsp; `Knit` &nbsp; `Roblox Studio`
 
-## Selected Work
+## Experience
 
 <table>
   <tr>
@@ -44,7 +44,7 @@ I also share my dev process on [TikTok](https://www.tiktok.com/@prorsole.dev).
 
 Designed the game's core systems across frontend and backend, plus bug fixing and architecture. The game has passed **6M visits** with an active player base.
 
-[Play](https://www.roblox.com/games/92236982129943/An-Average-Tycoon-Anniversary) · [Group](https://www.roblox.com/communities/33484527/SyndicatedBuilders#!/about)
+[Play](https://www.roblox.com/games/92236982129943/An-Average-Tycoon-Anniversary) · [Group](https://www.roblox.com/communities/33484527/SyndicatedBuilders#!/about) · [Discord](https://discord.gg/ATjNKGjGJ)
 
 </td>
     <td width="50%" valign="top">
@@ -62,7 +62,24 @@ Built 100% solo: scripting, VFX, SFX, GFX and modeling. Founded **SCProle Studio
   </tr>
 </table>
 
-**See it in action →** [01](https://www.tiktok.com/@prorsole.dev/video/7591986043063127316) · [02](https://www.tiktok.com/@prorsole.dev/video/7583445317203315988) · [03](https://www.tiktok.com/@prorsole.dev/video/7581683648282348820) · [04](https://www.tiktok.com/@prorsole.dev/video/7569742750715776277) · [05](https://www.tiktok.com/@prorsole.dev/video/7624342040746216724) · [more on TikTok](https://www.tiktok.com/@prorsole.dev)
+## Showcase
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="assets/disaster-rush.gif" width="100%" alt="Disaster Rush — Robot Patrol disaster"/><br/><b>Disaster Rush</b><br/><sub>Robot Patrol disaster · solo project</sub></td>
+    <td width="50%" align="center"><img src="assets/world-blox.png" width="100%" alt="World Blox — 2D world simulation"/><br/><b>World Blox</b><br/><sub>2D world-simulation sandbox</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="assets/marvel-champions.gif" width="100%" alt="Marvel Champions — loading screen and character select"/><br/><b>Marvel Champions</b><br/><sub>Loading screen &amp; character select UI</sub></td>
+    <td width="50%" align="center"><img src="assets/puerto-rico-wanted.gif" width="100%" alt="Puerto Rico Wanted — intro sequence"/><br/><b>Puerto Rico Wanted</b><br/><sub>Intro &amp; loading sequence · commission</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="assets/global-messages.gif" width="100%" alt="Server-wide announcement system"/><br/><b>Global Announcements</b><br/><sub>Chat command → server-wide message · commission</sub></td>
+    <td width="50%" align="center"><img src="assets/likes-leaderboard.gif" width="100%" alt="Live top-likes leaderboard"/><br/><b>Likes Leaderboard</b><br/><sub>Live top-likes board &amp; profile card · commission</sub></td>
+  </tr>
+</table>
+
+**More videos →** [01](https://www.tiktok.com/@prorsole.dev/video/7591986043063127316) · [02](https://www.tiktok.com/@prorsole.dev/video/7583445317203315988) · [03](https://www.tiktok.com/@prorsole.dev/video/7581683648282348820) · [04](https://www.tiktok.com/@prorsole.dev/video/7569742750715776277) · [05](https://www.tiktok.com/@prorsole.dev/video/7624342040746216724) · [more on TikTok](https://www.tiktok.com/@prorsole.dev)
 
 ## Let's Work Together
 
