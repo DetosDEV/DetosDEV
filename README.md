@@ -81,6 +81,104 @@ Built 100% solo: scripting, VFX, SFX, GFX and modeling. Founded **SCProle Studio
 
 **More videos →** [01](https://www.tiktok.com/@prorsole.dev/video/7591986043063127316) · [02](https://www.tiktok.com/@prorsole.dev/video/7583445317203315988) · [03](https://www.tiktok.com/@prorsole.dev/video/7581683648282348820) · [04](https://www.tiktok.com/@prorsole.dev/video/7569742750715776277) · [05](https://www.tiktok.com/@prorsole.dev/video/7624342040746216724) · [more on TikTok](https://www.tiktok.com/@prorsole.dev)
 
+## Services
+
+`Gameplay Systems` &nbsp; `Backend & Data` &nbsp; `UI Scripting` &nbsp; `Bug Fixing & Debugging` &nbsp; `Optimization` &nbsp; `Existing Codebases` &nbsp; `Full Game Scripting`
+
+## Packages
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### Essential
+<sub>SIMPLE, FOCUSED, EFFECTIVE</sub>
+
+<h2>$25+</h2>
+<sub>TASK-BASED PAYMENT</sub>
+
+Perfect for specific tasks, individual systems, and smaller development needs.
+
+**You'll get**
+
+- Small bug fixes and debugging
+- Development of individual systems
+- UI scripting and gameplay features
+- Existing code improvements and optimization
+- Full game scripting paid in milestones
+- All services listed in [Services](#services)
+
+</td>
+    <td width="50%" valign="top">
+
+### Elevate
+<sub>DEDICATED DEVELOPMENT, BUILT TO SCALE</sub>
+
+<h2>$200+</h2>
+<sub>MONTHLY PAYMENT</sub>
+
+Best for established projects and teams looking for a reliable long-term developer.
+
+**You'll get**
+
+- Ongoing development and new features
+- Bug fixing and system maintenance
+- Continuous improvements and optimization
+- Daily or scheduled collaboration with your team, depending on availability
+- Long-term technical support
+- Weekly payment arrangements can also be discussed
+- All services listed in [Services](#services)
+
+</td>
+  </tr>
+</table>
+
+## FAQ
+
+<details open>
+<summary><b>Why me?</b></summary>
+<br/>
+
+I have **3+ years** of experience developing games in Roblox Studio, with a strong focus on Luau scripting, backend development, and gameplay systems.
+
+I've worked as **Lead Scripter on AAT**, a game with over **6 million visits**, where I contributed to core systems, data management, architecture, and gameplay features.
+
+I also develop my own projects, building modular systems, debugging, and working with existing codebases. I prioritize clean, maintainable code and reliable implementations — and I'm always willing to learn, adapt, and find the best solution for each project.
+
+</details>
+
+<details>
+<summary><b>Do you take Robux?</b></summary>
+<br/>
+
+Yes, I can accept Robux depending on the project and payment method, though **USD is generally preferred**. Payment terms are discussed and agreed upon before starting any work.
+
+</details>
+
+<details>
+<summary><b>Do you take % (revenue share)?</b></summary>
+<br/>
+
+I generally prefer fixed payments over revenue share alone. However, I'm open to percentage-based agreements when they include a **reasonable upfront payment** and the project has a clear scope and potential.
+
+</details>
+
+<details>
+<summary><b>Can you work with old code?</b></summary>
+<br/>
+
+Absolutely. I can work with existing codebases, understand their structure, fix bugs, improve performance, and implement new features. I'm comfortable with different frameworks and coding styles — if a major refactor is necessary, we'll discuss it beforehand.
+
+</details>
+
+<details>
+<summary><b>Can you work with teams?</b></summary>
+<br/>
+
+Yes. I've worked alongside other developers and understand the importance of communication, collaboration, and consistent code standards. I'm comfortable coordinating with programmers, builders, modelers, UI designers, and other team members to integrate systems and keep development organized.
+
+</details>
+
 ## Let's Work Together
 
 Open for **commissions** of any kind of system, and for **part-time** or **full-time** roles when the game's vision, design and compensation are the right fit.
