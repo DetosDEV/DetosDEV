@@ -60,6 +60,43 @@ Built 100% solo: scripting, VFX, SFX, GFX and modeling. Founded **SCProle Studio
 
 </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**2D World Simulation**<br/>
+<sub>SOLO DEVELOPER · PERSONAL PROJECT</sub>
+
+A 2D world-simulation sandbox inspired by World Blox, built **100% solo**.
+
+</td>
+    <td width="50%" valign="top">
+
+**Marvel Champions**<br/>
+<sub>LEAD SCRIPTER · CONTRACT</sub>
+
+Hired to build **all of the game's core systems**, along with the loading screen and character select UI.
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**Puerto Rico Wanted**<br/>
+<sub>COMMISSION · INTRO &amp; MAP</sub>
+
+Commissioned to create the game's intro sequence and map.
+
+</td>
+    <td width="50%" valign="top">
+
+**Commissions**<br/>
+<sub>COMMISSIONS · SYSTEMS</sub>
+
+- **Global Announcements** — chat command that broadcasts a server-wide message
+- **Likes Leaderboard** — live top-likes board with player profile card
+
+</td>
+  </tr>
 </table>
 
 ## Showcase
@@ -67,7 +104,7 @@ Built 100% solo: scripting, VFX, SFX, GFX and modeling. Founded **SCProle Studio
 <table>
   <tr>
     <td width="50%" align="center"><img src="assets/disaster-rush.gif" width="100%" alt="Disaster Rush — Robot Patrol disaster"/><br/><b>Disaster Rush</b><br/><sub>Robot Patrol disaster · solo project</sub></td>
-    <td width="50%" align="center"><img src="assets/world-blox.png" width="100%" alt="World Blox — 2D world simulation"/><br/><b>World Blox</b><br/><sub>2D world-simulation sandbox</sub></td>
+    <td width="50%" align="center"><img src="assets/world-blox.png" width="100%" alt="2D world simulation inspired by World Blox"/><br/><b>2D World Simulation</b><br/><sub>Inspired by World Blox · solo project</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center"><img src="assets/marvel-champions.gif" width="100%" alt="Marvel Champions — loading screen and character select"/><br/><b>Marvel Champions</b><br/><sub>Loading screen &amp; character select UI</sub></td>
